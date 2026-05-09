@@ -1,0 +1,22 @@
+{
+  "name": "crypto-signal-bot",
+  "version": "1.0.0",
+  "description": "Crypto trading signal bot with RSI, MACD, Bollinger Bands and AI explanations",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["crypto", "trading", "signals", "typescript", "binance", "telegram", "claude"],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "@anthropic-ai/sdk": "^0.24.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.3"
+  }
+}
